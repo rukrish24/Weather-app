@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="card">
+        <!-- Search input and button -->
+        <div class="search">
+            <input type="text" placeholder="Enter city name" spellcheck="false" class="search-input">
+            <button class="search-button"><img src="https://www.freeiconspng.com/uploads/search-icon-png-2.png"
+                    alt="Search Icon"></button>
+        </div>
+
+        <!-- Error message display -->
+        <div class="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <!-- Main weather display section -->
+        <div class="weather">
+            <h1 class="temp">22°c</h1>
+            <h2 class="city">New York</h2>
+            <div class="details">
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/728/728091.png" alt="Humidity Icon">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p class="text-small">Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="https://cdn-icons-png.flaticon.com/512/136/136709.png" alt="Wind Icon">
+                    <div>
+                        <p class="wind">15 km/h</p>
+                        <p class="text-small">Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

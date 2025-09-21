@@ -1,0 +1,144 @@
+
+        /* General body styling */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #e5e5e5;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Main container for the weather app card */
+        .card {
+            width: 90%;
+            max-width: 400px;
+            background: linear-gradient(135deg, #00feba, #5b548a);
+            color: #fff;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        /* Search box styling */
+        .search {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .search-input {
+            border: 0;
+            outline: 0;
+            background: #ebfffc;
+            color: #555;
+            padding: 12px 25px;
+            height: 50px;
+            border-radius: 30px;
+            flex: 1;
+            margin-right: 16px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        
+        .search-input:focus {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .search-button {
+            border: 0;
+            outline: 0;
+            background: #ebfffc;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .search-button img {
+            width: 16px;
+        }
+
+        .search-button:hover {
+            transform: scale(1.1);
+        }
+
+        /* Weather display section */
+        .weather {
+            display: none; /* Hidden by default */
+        }
+        
+        /* .weather img.weather-icon {
+         width: 90px;
+        height: 90px;
+        margin-top: -1px;
+        }    */
+
+        .weather h1.temp {
+            font-size: 60px;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .weather h2.city {
+            font-size: 30px;
+            font-weight: 400;
+            margin-top: -10px;
+        }
+
+        /* Humidity and wind details section */
+        .details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            margin-top: 50px;
+        }
+
+        .col {
+            display: flex;
+            align-items: center;
+            text-align: left;
+        }
+
+        .col img {
+            width: 40px;
+            margin-right: 10px;
+        }
+
+        .col p.humidity,
+        .col p.wind {
+            font-size: 16px;
+            margin: 0;
+            font-weight: bold;
+        }
+        
+        .col .text-small {
+            font-size: 12px;
+            font-weight: 300;
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Error message styling */
+        .error {
+            display: none; /* Hidden by default */
+            text-align: left;
+            margin-left: 10px;
+            font-size: 14px;
+            color: #ff5555;
+            margin-top: 10px;
+        }
+  
